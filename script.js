@@ -1,0 +1,1 @@
+function demo(){alert('AI Clipping Demo!')} function contact(e){e.preventDefault();alert('Thanks! We will contact you.');}
